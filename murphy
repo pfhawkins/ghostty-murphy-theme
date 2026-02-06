@@ -1,0 +1,34 @@
+# Murphy
+# Converted from vim colorscheme murphy.vim
+# Original author: Ron Aaron <ron@ronware.org>
+# Green foreground on black background
+
+# Background and foreground
+background = 000000
+foreground = 87ff87
+
+# Cursor
+cursor-color = 87ff87
+cursor-text = 000000
+
+# Selection
+selection-background = 005f00
+selection-foreground = ffffff
+
+# ANSI Colors (from g:terminal_ansi_colors in the vim theme)
+palette = 0=#303030
+palette = 5=#ffa700
+palette = 12=#005f00
+palette = 3=#ffd7af
+palette = 4=#87afff
+palette = 1=#ffafaf
+palette = 6=#00afaf
+palette = 7=#bcbcbc
+palette = 8=#444444
+palette = 9=#ff0000
+palette = 10=#00875f
+palette = 11=#ffff00
+palette = 2=#005fff
+palette = 13=#ff00ff
+palette = 14=#00ffff
+palette = 15=#ffffff
